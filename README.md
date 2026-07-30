@@ -2,17 +2,17 @@
 
 ### Data Science · Machine Learning · Deep Learning · NLP · Computer Vision
 
-I build end-to-end data and AI projects that connect a real problem with exploration, modeling, evaluation, and clear communication. This profile brings together **52 portfolio projects** across classical machine learning, deep learning, NLP, forecasting, recommender systems, and multi-agent AI.
+I build end-to-end data and AI projects that connect a real problem with exploration, modeling, evaluation, and clear communication. This profile brings together **51 public portfolio projects** across classical machine learning, deep learning, NLP, forecasting, recommender systems, and multi-agent AI.
 
 [![Kaggle](https://img.shields.io/badge/Kaggle-jalesummak-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/jalesummak)
-[![Repositories](https://img.shields.io/badge/GitHub-52%20Projects-181717?logo=github)](https://github.com/jalesummak?tab=repositories)
+[![Repositories](https://img.shields.io/badge/GitHub-51%20Public%20Projects-181717?logo=github)](https://github.com/jalesummak?tab=repositories)
 
 ## Featured projects
 
 | Project | What it demonstrates |
 |---|---|
 | [EyeFriendly Multi-Agent](https://github.com/jalesummak/eyefriendly-multi-agent) | Accessible, multilingual multi-agent vision assistant. |
-| [Algorithmic Trading System](https://github.com/jalesummak/algorithmic-trading-system) | Multi-stage crypto research, feature engineering, ML and backtesting. |
+| [GTSRB Traffic Sign Recognition](https://github.com/jalesummak/gstrb-traffic) | Deep-learning traffic-sign recognition with application code. |
 | [Scoliosis Cobb Angle Regression](https://github.com/jalesummak/scoliosis-cobb-angle-real-data) | Medical imaging workflow for Cobb-angle estimation. |
 | [Fake News Detection](https://github.com/jalesummak/fake-news-detection) | Transformer-based NLP classification project. |
 | [Indian Bird Classification](https://github.com/jalesummak/indian-bird-cnn) | CNN and transfer-learning image classification. |
@@ -34,7 +34,7 @@ I build end-to-end data and AI projects that connect a real problem with explora
 
 ### Regression, Forecasting & Trading
 
-[Algorithmic Trading System](https://github.com/jalesummak/algorithmic-trading-system) · [Bike Demand](https://github.com/jalesummak/bike-demand) · [Diamonds Price Prediction](https://github.com/jalesummak/diamonds-price-prediction) · [Future Sales Prediction](https://github.com/jalesummak/future-sales-prediction) · [Health Insurance Premium Predictıon](https://github.com/jalesummak/health-insurance-premium-prediction) · [Predicting Student Exam Score](https://github.com/jalesummak/predicting-student-exam-score) · [Regression With An Insurance Dataset](https://github.com/jalesummak/regression-with-an-insurance-dataset) · [Rossman Forecast](https://github.com/jalesummak/rossman-forecast) · [Time Series Forecast](https://github.com/jalesummak/time-series-forecast) · [Waiter Tips Prediction](https://github.com/jalesummak/waiter-tips-prediction) · [Wine Quality](https://github.com/jalesummak/wine-quality)
+[Bike Demand](https://github.com/jalesummak/bike-demand) · [Diamonds Price Prediction](https://github.com/jalesummak/diamonds-price-prediction) · [Future Sales Prediction](https://github.com/jalesummak/future-sales-prediction) · [Health Insurance Premium Predictıon](https://github.com/jalesummak/health-insurance-premium-prediction) · [Predicting Student Exam Score](https://github.com/jalesummak/predicting-student-exam-score) · [Regression With An Insurance Dataset](https://github.com/jalesummak/regression-with-an-insurance-dataset) · [Rossman Forecast](https://github.com/jalesummak/rossman-forecast) · [Time Series Forecast](https://github.com/jalesummak/time-series-forecast) · [Waiter Tips Prediction](https://github.com/jalesummak/waiter-tips-prediction) · [Wine Quality](https://github.com/jalesummak/wine-quality)
 
 ### Clustering & Recommender Systems
 
